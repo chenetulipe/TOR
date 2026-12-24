@@ -1,6 +1,6 @@
 # T.O.R: Technology, Ores & Resources
 
-Crystal powered machines, glowing grottos, sunken ruins and two bosses. For Minecraft 1.21.1 with NeoForge.
+Crystal powered machines, glowing grottos, sunken ruins and two bosses. For Minecraft 1.21.1 with NeoForge and 1.20.1 with Forge.
 
 ![The arena of a sunken ruin](docs/img/share.jpg)
 
