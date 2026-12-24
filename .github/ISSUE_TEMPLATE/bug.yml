@@ -1,0 +1,14 @@
+name: Bug
+description: Something is broken or crashes
+labels: [bug]
+body:
+  - type: input
+    attributes: {label: T.O.R version, placeholder: 1.0.0}
+    validations: {required: true}
+  - type: input
+    attributes: {label: NeoForge version and modpack, placeholder: 21.1.172}
+  - type: textarea
+    attributes: {label: What happened?, description: What you did and what you saw.}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: Crash report or latest.log}

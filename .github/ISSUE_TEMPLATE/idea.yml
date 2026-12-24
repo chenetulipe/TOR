@@ -1,0 +1,7 @@
+name: Idea
+description: Suggest something for the mod
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes: {label: Your idea}
+    validations: {required: true}
