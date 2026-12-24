@@ -1,11 +1,17 @@
 # Changelog
 
+## 1.2.1 (NeoForge 1.21.1 and Forge 1.20.1), 2026-12-25
+- **44 items redrawn**: ingots, gems, shards, sigils, jewels and special weapons. The dark outline around items is gone.
+- **Counterpoint Shield fixed**: it is held and raised the right way.
+- **Jewels are visible with Curios**: mantle, monocle, anchor and ring show on your character.
+- Clearer names: Cinder Flute, Null Flute, Captive Voice and Anchor Charm. Items you already own are kept.
+
 ## 1.2.0 (NeoForge 1.21.1 and Forge 1.20.1), 2026-12-24
 - **A new dimension, the Shattered Choir:** floating crystal islands, villages, temples and a mount you can fly. Calm by day, dangerous at night.
 - **Three new bosses:** the Cinder Cantor in the Nether, Orpheon in the Choir, the Unsung in the End.
 - New weapons and jewels, and crystals you can set in your armour.
 - More than 30 blocks, 6 creatures, 18 advancements, sung music, 8 new chapters in the guide book.
-- The Resonant Heart now needs a Cinder Reed. Ethereum is only found on the outer islands of the End and only melts in the Foundry.
+- The Resonant Heart now needs a Cinder Flute. Ethereum is only found on the outer islands of the End and only melts in the Foundry.
 - Worlds made with 1.0.0 and 1.1.0 keep working. Make a backup first.
 
 ## 1.1.0 (NeoForge 1.21.1 and Forge 1.20.1), 2026-12-24
