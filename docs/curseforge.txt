@@ -1,0 +1,61 @@
+## Crystals power everything. Something guards them.
+
+![The arena at the bottom of a Sunken Ruin](https://chenetulipe.github.io/TOR/img/arena.jpg)
+
+**T.O.R** (Technology, Ores & Resources) adds machines that run on crystals, caves that glow in the dark, and ruins buried under your feet.
+
+Version 1.0.0 is a full rebuild for **Minecraft 1.21.1 with NeoForge**, with new textures. It also takes over from [Ore Expansion](https://www.curseforge.com/minecraft/mc-mods/chenetulipe-ore-expansion).
+
+### Azurite grottos
+![An azurite grotto](https://chenetulipe.github.io/TOR/img/grotto.jpg)
+
+Giant crystals, crystal flowers and hanging vines, deep underground. Your first crystal comes from here.
+
+### Machines, cables and pipes
+![The machines](https://chenetulipe.github.io/TOR/img/machines.jpg)
+
+- Put a crystal on a machine and it runs. A better crystal makes it faster.
+- The **Crystal Hub** and its cables power your whole base.
+- **Item pipes** move items between blocks. Set each end with the wrench.
+
+### Ruins under your feet
+![The nave of a Sunken Ruin](https://chenetulipe.github.io/TOR/img/nave.jpg)
+
+A small stone circle hides a staircase. Below are mazes full of rooms, chests and monsters, then a great nave and an arena. **Ember Ruins** wait in deserts, badlands and savannas. Craft a **Ruin Seeker** if you cannot find one.
+
+### Two bosses
+![The Clodyx Colossus](https://chenetulipe.github.io/TOR/img/colossus.jpg)
+
+- **Clodyx Colossus:** step back from the swing, jump over the wave, leave the glowing circles.
+- **Draallium Scorpion:** stay out of its front and keep moving when it digs.
+
+Each one drops what you need for a unique weapon.
+
+### It explains itself
+- A **guide book** covers the whole mod.
+- Hover an item in your inventory and press **G** to watch an animated guide.
+- With **JEI** installed, every machine recipe is there.
+
+### Questions
+**Which version do I need?** 1.0.0 for Minecraft 1.21.1 with NeoForge. The old 1.20.1 Forge version is still in the Files tab.
+
+**Can I move my old world?** No. The rebuild uses new items and blocks, so start a new world.
+
+**Can I use it in a modpack?** Yes, no need to ask.
+
+**Where can I follow the updates?** On the [T.O.R website](https://chenetulipe.github.io/TOR/). Bugs, ideas and translations are welcome on [GitHub](https://github.com/chenetulipe/TOR).
+
+### Need a server for your group?
+Kinetic Hosting is my hosting partner. Use the code **CHENETULIPE36** for 15% off your first month.
+
+[![Kinetic Hosting, 15% off with code CHENETULIPE36](https://i.imgur.com/BhU2c2U.png)](https://billing.kinetichosting.net/aff.php?aff=872)
+
+*This is a partner link: ordering through it supports my projects.*
+
+### Help and feedback
+Found a bug? Leave a comment with the mod version and your crash report, or join the [Discord server](https://discord.com/invite/9VByasRW7Q). If a fight feels too hard or too easy, tell me.
+
+### More from me
+- [Dragons, Guns and Tech](https://www.curseforge.com/minecraft/modpacks/dragons-guns-and-tech): dragons, firearms, magic and machines (1.20.1)
+- [Legendary Survival Ores](https://www.curseforge.com/minecraft/modpacks/chenetulipe-legendary-survival-ores): Vanilla+ with hundreds of ores (1.20.1)
+- [New Random Items PvP](https://www.curseforge.com/minecraft/modpacks/chenetulipe-new-random-items-pvp): random loot and recipes (1.20.1)
