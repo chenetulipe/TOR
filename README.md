@@ -1,10 +1,11 @@
 # T.O.R: Technology, Ores & Resources
 
-Crystal powered machines, glowing grottos, sunken ruins and two bosses. For Minecraft 1.21.1 with NeoForge and 1.20.1 with Forge.
+Crystal powered machines, buried ruins, a dimension of floating islands and five bosses. For Minecraft 1.21.1 with NeoForge and 1.20.1 with Forge.
 
-![The arena of a sunken ruin](docs/img/share.jpg)
+![Orpheon, the boss of the Shattered Choir](docs/i/share.jpg)
 
 - [Website and updates](https://chenetulipe.github.io/TOR/)
+- [Wiki](https://chenetulipe.github.io/TOR/wiki.html)
 - [Download on CurseForge](https://www.curseforge.com/minecraft/mc-mods/chenetulipe-technology-ores-resources)
 - [Discord](https://discord.com/invite/9VByasRW7Q)
 
