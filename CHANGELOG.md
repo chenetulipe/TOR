@@ -1,5 +1,38 @@
 # Changelog
 
+## 1.4.0 (NeoForge 1.21.1 and Forge/NeoForge 1.20.1), 2026-12-25
+### Easier to follow
+- **Guide**: you get the guide book when you start, with a chapter that tells you what comes next. It also explains the masks, the cages, the gongs and the alloys.
+- **Ruin Seeker**: one page lists every place in the right order, Nether and End included.
+- **Bosses**: each one has a weakness, written in the guide, and pauses more between attacks. The Colossus is easier for a first boss.
+- **Resonant Gongs** in the arenas stun the boss. Near your base, they reveal and weaken monsters.
+### New content
+- **The Great Fresco**: one engraved story in eight pieces and three colours. Ruins keep some on their walls, chests hide the others.
+- **Cages of the Guards** replace spawners in the ruins: beat two waves and take the reward.
+- **Five new rooms** in the ruins, and a small abandoned house in the forests.
+- **Two alloys**, Echo Steel and Storm Bronze, with the Mending Plate and the Recall Horn.
+- **Three crystals** that make machines faster in the rain, in water or in the End.
+- **Three flowers**, ladders, miners' lamps, and a case for your masks.
+- **Masks** can be worn in Curios slots. Every priest gives a mask and a piece of armour.
+### Improved
+- More than a hundred block textures redrawn, as well as the music discs, the willow door and trapdoor, and several creatures.
+- Barrels are never empty and chests are more generous.
+- The indium sword is now a rapier. Rare items no longer break.
+- The bookbinder accepts any crystal and takes all your pages at once. The wrench puts machines back in your bag.
+- Portal, gate and boss music are quieter.
+### Fixed
+- Lecterns, chests and hanging lanterns that faced or floated the wrong way.
+- `/locate` now leads to the entrance of each place.
+- A Heart of the Sea can now be turned into a key and pearls.
+### Works better with other mods
+- **Better Combat** and **Epic Fight**: each weapon has the right moves.
+- **Create**, **Mekanism** and **Immersive Engineering** crush our ores. **Farmer's Delight** cuts our flowers.
+- **Lootr**: every player gets their own loot in our chests, and the chests keep their look.
+- Dungeons also appear in deserts, mountains and forests added by other mods.
+- Altars, cages and sealed rooms can no longer be moved with Create, Mekanism or Carry On.
+
+Worlds from 1.0.0 and later keep working. New places and rooms appear in areas you have not explored yet. Make a backup first.
+
 ## 1.3.1 (NeoForge 1.21.1 and Forge/NeoForge 1.20.1), 2026-12-25
 
 - Fixed: the world could stop loading near a new village. The archivist looked for a map while its village was still being built. Update if you use 1.3.0; worlds made with 1.3.0 keep working.
