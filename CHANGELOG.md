@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.4.1 (NeoForge 1.21.1 and Forge/NeoForge 1.20.1), 2026-12-25
+### Clearer
+- **Gate of the Choir**: any four different crystals now open it. If some are missing, the message names them and sparks already show where to build the ring.
+- **Mask pedestals** tell you that you can take your masks back.
+- Better explanations for the Tuning Fork, the Bottled Chord and the Mine Charge.
+### Improved
+- **Draallium Scorpion**: its claws now drag you in and the sting comes right after. Dodge the sting and its tail stays stuck in the ground. A shield breaks the grip.
+- **Discords** are surrounded by a red haze.
+- **Each ruin tells its own story**: the engraved frescoes are now different from one dungeon to another, in newly explored areas.
+- The cape of the indium armour moves when you walk and fall.
+- New look for the braziers, and a crystal instead of a flame in the machine menus.
+### Fixed
+- The wall that hides the strongroom of the mine could be broken by hand. It now holds until the Topaz Driller is beaten (newly generated mines).
+- The frescoes of a strongroom stayed unbreakable after the room was opened.
+
 ## 1.4.0 (NeoForge 1.21.1 and Forge/NeoForge 1.20.1), 2026-12-25
 ### Easier to follow
 - **Guide**: you get the guide book when you start, with a chapter that tells you what comes next. It also explains the masks, the cages, the gongs and the alloys.
