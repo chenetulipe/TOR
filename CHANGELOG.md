@@ -1,5 +1,28 @@
 # Changelog
 
+## 1.3.0 (NeoForge 1.21.1 and Forge 1.20.1), 2026-12-25
+### New places
+- **Drowned Mines**: a new dungeon in the mountains, with a flooded cavern and a mechanical boss at the bottom, the Topaz Driller.
+- **Four new temples and bosses** in the Shattered Choir: Hivernal, Margara, Carmine and Seraph.
+- **Archive houses** in villages, with an archivist who sells pages and a map to the first grotto.
+- **Explorers' camps** in the azurite grottos. Grottos are now rarer.
+- **Treasure rooms** in every dungeon. Their walls cannot be broken: place masks on the pedestals to open them, then take the masks back.
+### New content
+- **Ten Prismarchs and ten masks**, each with its own power. Crouch twice to use it.
+- **New progression**: boss trophies make the next crystals in the Echo Forge, and those crystals open the next fights.
+- **New machines**: Echo Forge and Prism Kiln. All machines are now animated in 3D.
+- **New creatures**: Grimoire, Urnling, Pit Hound, Lost Lantern, and the beasts of the mines and caves.
+- **New ores and weapons**: blood ruby, storm topaz and choir opal, with the Blood Axe, Storm Bow and Opal Staff.
+- **Guide book**: it now starts nearly empty. Find lost pages and bind them to fill it.
+- **Many building blocks**: brick variants, doors, chests, bookshelves, webs, bars, lamps and crafting tables in the colours of each dungeon.
+### Improved
+- Items, ores, blocks and spawn eggs redrawn.
+- Every creature has its own sounds, idle animations and effects. Bosses have phases, better models and new music.
+- Ethereum is now called Etherite. Items you already own are kept.
+- The mod is now translated in English and French only.
+
+Worlds from 1.0.0 and later keep working. New structures appear in areas you have not explored yet. Make a backup first.
+
 ## 1.2.1 (NeoForge 1.21.1 and Forge 1.20.1), 2026-12-25
 - **44 items redrawn**: ingots, gems, shards, sigils, jewels and special weapons. The dark outline around items is gone.
 - **Counterpoint Shield fixed**: it is held and raised the right way.
