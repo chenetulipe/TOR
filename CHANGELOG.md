@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.1 (NeoForge 1.21.1 and Forge/NeoForge 1.20.1), 2026-12-25
+
+- Fixed: the world could stop loading near a new village. The archivist looked for a map while its village was still being built. Update if you use 1.3.0; worlds made with 1.3.0 keep working.
+
 ## 1.3.0 (NeoForge 1.21.1 and Forge 1.20.1), 2026-12-25
 ### New places
 - **Drowned Mines**: a new dungeon in the mountains, with a flooded cavern and a mechanical boss at the bottom, the Topaz Driller.
