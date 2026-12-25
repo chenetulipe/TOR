@@ -1,5 +1,7 @@
 # T.O.R: Technology, Ores & Resources
 
+**[Development](development/README.md)** | **[Skills](skills/README.md)** | **[Changelog](CHANGELOG.md)** | **[Contributing](CONTRIBUTING.md)**
+
 Crystal powered machines, buried ruins, a dimension of floating islands and ten bosses. For Minecraft 1.21.1 with NeoForge and 1.20.1 with Forge or NeoForge.
 
 ![Orpheon, the boss of the Shattered Choir](docs/i/share.jpg)
@@ -18,6 +20,8 @@ Crystal powered machines, buried ruins, a dimension of floating islands and ten 
 | Folder | Content |
 |---|---|
 | `translations/` | The language files of the mod. You can improve them. |
+| `development/` | How the mod is made and tested. |
+| `skills/` | Guides about modding that you can reuse. |
 | `docs/` | The website. |
 
 The source code of the mod is not published here for now.
