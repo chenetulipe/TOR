@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.5.0 (NeoForge 1.21.1 and Forge/NeoForge 1.20.1), 2026-12-25
+### New places
+- **Ember ruins are now a great forge pit**: three broken rings around a glowing core, a lava lake at the bottom, stairs along the void and two bridges. Rooms open all around it.
+- **Ember Vents** smoke before they spit fire. You can craft them for your own base.
+- **Sunken ruins keep their maze** and gain walled-up rooms. Look for cracked bricks.
+- **Nether shrines** now have up to three crypts to explore, at the end of broken paths.
+- **End shrines** are surrounded by towers you can climb, with a chest at the top.
+### A clearer start
+- The advancements (L) now show the way from the first grotto to the temples of the Choir.
+- New players get a short message with the first step.
+- The guide book explains the new places.
+### Improved
+- Better lighting in the ruins, the mine and the Colossus arena.
+
+New buildings only appear in areas you have not explored yet. Your worlds keep working. Make a backup before you update.
+
 ## 1.4.1 (NeoForge 1.21.1 and Forge/NeoForge 1.20.1), 2026-12-25
 ### Clearer
 - **Gate of the Choir**: any four different crystals now open it. If some are missing, the message names them and sparks already show where to build the ring.
