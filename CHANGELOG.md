@@ -1,5 +1,23 @@
 # Changelog
 
+## 2.0.0 (NeoForge 1.21.1), 2026-12-26
+### The White World
+- **A new dimension**: bring the ten masks to the great white cloud of the Shattered Choir and open the portal.
+- **Four guardians**, each at the foot of a giant pillar: the Watcher, the Weaver, the House Bearer and the Stilt Reaper.
+- **A tower above the clouds** with eleven halls: traps, puzzles, a hall to rest, and the whole story on its walls.
+- **Two last bosses** at the end. They get stronger when you play with friends.
+### New things to find
+- A scythe, a hammer, two daggers, two apples, new crystals and the relics of the guardians.
+- **The mask case**: press N to choose your mask.
+- A new enchantment for boots: crouch in the air to dash.
+- Shards of Day push you forward when you fly with an elytra.
+- More than 60 new frescoes, and a bench to paint them.
+- Many new blocks to build with: white stones, marbles, clouds and black metal.
+### Music
+- New songs for the White World, the tower and every new boss.
+
+The White World opens in worlds you already have. Its cloud only appears in areas of the Choir you have not explored yet. Make a backup before you update.
+
 ## 1.5.0 (NeoForge 1.21.1 and Forge/NeoForge 1.20.1), 2026-12-25
 ### New places
 - **Ember ruins are now a great forge pit**: three broken rings around a glowing core, a lava lake at the bottom, stairs along the void and two bridges. Rooms open all around it.

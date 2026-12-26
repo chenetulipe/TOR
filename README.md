@@ -13,6 +13,8 @@ Crystal powered machines, buried ruins, a dimension of floating islands and ten 
 
 | | |
 |---|---|
+| ![The white cloud in the Shattered Choir](docs/img/cf20-cloud.jpg) | ![The White World and its tower](docs/img/cf20-whiteworld.jpg) |
+| ![Hall 11 of the White Tower](docs/img/cf20-tower.jpg) | ![Solkaroth in the crater](docs/img/cf20-solkaroth.jpg) |
 | ![The arena of the Sunken Ruins](docs/img/cf14-arena.jpg) | ![The Drowned Mines](docs/img/cf13-mine.jpg) |
 | ![Hivernal in its frozen temple](docs/img/cf13-hivernal.jpg) | ![The great fresco](docs/img/cf14-fresco.jpg) |
 
