@@ -2,7 +2,7 @@
 
 **[Development](development/README.md)** | **[Skills](skills/README.md)** | **[Changelog](CHANGELOG.md)** | **[Contributing](CONTRIBUTING.md)**
 
-Crystal powered machines, buried ruins, a dimension of floating islands and ten bosses. For Minecraft 1.21.1 with NeoForge and 1.20.1 with Forge or NeoForge.
+Crystal powered machines, buried ruins, two new dimensions and sixteen bosses. For Minecraft 1.21.1 with NeoForge and 1.20.1 with Forge or NeoForge.
 
 ![Orpheon, the boss of the Shattered Choir](docs/i/share.jpg)
 

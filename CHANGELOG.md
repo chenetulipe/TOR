@@ -1,5 +1,18 @@
 # Changelog
 
+## 2.1.0 (NeoForge 1.21.1 and Forge 1.20.1), 2026-12-31
+### The fall of the tower
+- **The Eleventh is now fought on the roof of the tower.** The roof cracks, everyone falls through the clouds, and the fight goes on in the crater.
+- **The four pillars really break.** They tilt, lose pieces that crash around them and leave a broken stump. A passage opens at the foot, with a chest inside.
+- **The Hollow Chanter sings.** The tall creature of the red nights has a new attack: a ray that turns after you. Run across it, hide behind a wall, or hit it before the note comes out. It also has new movements.
+- Players thrown off the roof are brought back instead of dying in the void.
+### Compatibility
+- **Apotheosis**: seven T.O.R gems, T.O.R weapons and armour in affix loot, and power for the T.O.R bookshelves.
+- **Create**: every T.O.R ore can go through the crushing wheels.
+- **Epic Fight**: moves for the weapons of the White World.
+
+Worlds from 2.0 keep working: pillars that were already broken finish their fall. Make a backup before you update.
+
 ## 2.0.0 (NeoForge 1.21.1), 2026-12-26
 ### The White World
 - **A new dimension**: bring the ten masks to the great white cloud of the Shattered Choir and open the portal.
