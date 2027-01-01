@@ -1,5 +1,19 @@
 # Changelog
 
+## 2.2.0 (NeoForge 1.21.1 and Forge 1.20.1), 2027-01-01
+### New blocks, new light
+- **More than 250 block textures are redrawn.** Ores, crystal blocks, bricks, metals, woods, the white stones and the furniture: cleaner shapes, more shades, and ores that do not all look the same.
+- **Chests open.** The lid moves like a normal chest. Braziers have a real flame, and the lights are softer at night.
+- **The masks of Solkaroth can be broken.** When he takes the face of a priest, hit the mask that lights up before the end: it bursts, his attack stops, and he is hurt. Once they are all gone, his crown is bare.
+- **Liquid Light**, a new liquid of the White World. You can breathe in it, the undead burn in it, and you can carry it in a bucket.
+- **The white cloud is longer.** Halfway through the tunnel, a round hall opens to the sky, with a pool of light.
+- The mask case no longer makes the masks turn around you: the one you chose hangs from your belt. It needs Curios.
+- Masks in item frames now rest against the wall.
+- The game no longer shows its "experimental settings" warning when you open a world.
+- A few small things in the world are not quite right any more. Keep your eyes open.
+
+Worlds from 2.1 keep working. The longer cloud only appears in areas of the Choir you have not explored yet. Make a backup before you update.
+
 ## 2.1.0 (NeoForge 1.21.1 and Forge 1.20.1), 2026-12-31
 ### The fall of the tower
 - **The Eleventh is now fought on the roof of the tower.** The roof cracks, everyone falls through the clouds, and the fight goes on in the crater.
